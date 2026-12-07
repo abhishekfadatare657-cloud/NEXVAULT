@@ -37,3 +37,7 @@ NEXVAULT 2 audit notes
 - Static validation performed: JavaScript syntax check, archive content check, required-page and asset-reference checks. A real Samsung/Android device test has not been performed in this environment.
 - Added best-effort same-origin migration from the prior VAULTPLAY v3 browser storage keys (including compatible saved video records). Existing VAULTPLAY records are left in place; migration is possible only when both apps are served from the same browser origin and the browser exposes the old storage.
 - NEXVAULT locks when the app is sent to the background while a PIN is configured. Opening the Android file picker may also trigger a background transition on some devices.
+
+
+NEXVAULT v4 — ROYAL AWARDS
+The Royal Queen section now has six independent award categories, each with its own trophy artwork, current winner, profile picker, video/profile-image counts, and winner-change history. Winner selections are stored in the local app data on this device. Profile portraits continue to use IndexedDB image storage. The six trophy PNG assets are bundled in /assets and cached by the service worker.

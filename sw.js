@@ -1,6 +1,6 @@
 /* NEXVAULT v1 service worker. Local app data is never cleared during updates. */
-const CACHE='nexvault-static-v3';
-const FILES=['./','./index.html','./styles.css?v=3','./app.js?v=3','./manifest.json?v=3','./version.json','./assets/royal-crown.svg'];
+const CACHE='nexvault-static-v4';
+const FILES=['./','./index.html','./styles.css?v=4','./app.js?v=4','./manifest.json?v=4','./version.json','./assets/royal-crown.svg','./assets/award-01-best-pussy.png','./assets/award-02-best-body-figure.png','./assets/award-03-adult-glamour.png','./assets/award-04-sexy-newcomer.png','./assets/award-05-hot-bhabhi.png','./assets/award-06-royal-queen.png'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting()})()));
 self.addEventListener('message',event=>{if(event.data&&event.data.type==='SKIP_WAITING')self.skipWaiting()});
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith('nexvault-static-')&&key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim()})()));
