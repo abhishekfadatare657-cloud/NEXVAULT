@@ -1,0 +1,11 @@
+{
+  "name": "NEXVAULT — Your Private Media Vault",
+  "short_name": "NEXVAULT",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080809",
+  "theme_color": "#080809",
+  "description": "A private, local-first profile and media vault with games and personalization."
+}

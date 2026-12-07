@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" role="img" aria-label="Antique gold royal crown">
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="0.9" y2="1"><stop stop-color="#fff0b4"/><stop offset=".32" stop-color="#c5a15a"/><stop offset=".7" stop-color="#8a6429"/><stop offset="1" stop-color="#f2d58c"/></linearGradient>
+ <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff9aa9"/><stop offset="1" stop-color="#720f26"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<path d="M24 62 L61 92 L83 25 L120 78 L157 25 L179 92 L216 62 L198 139 L42 139Z" fill="#c5a15a" opacity=".3" filter="url(#shadow)"/>
+<path d="M24 53 L61 88 L83 18 L120 73 L157 18 L179 88 L216 53 L198 132 L42 132Z" fill="url(#gold)" stroke="#f7e2a6" stroke-width="4" stroke-linejoin="round"/>
+<path d="M42 111 Q120 130 198 111 L198 141 Q120 159 42 141Z" fill="url(#gold)" stroke="#8a6429" stroke-width="3"/>
+<path d="M83 18 Q120 2 157 18" fill="none" stroke="#fff0b4" stroke-width="4"/>
+<g fill="url(#ruby)" stroke="#f8d98b" stroke-width="3"><circle cx="83" cy="18" r="9"/><circle cx="120" cy="73" r="11"/><circle cx="157" cy="18" r="9"/><circle cx="24" cy="53" r="7"/><circle cx="216" cy="53" r="7"/></g>
+<path d="M55 124 Q120 139 185 124" fill="none" stroke="#fff0b4" stroke-width="3"/>
+</svg>
