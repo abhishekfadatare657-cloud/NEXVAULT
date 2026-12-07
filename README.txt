@@ -1,15 +1,15 @@
 NEXVAULT — COMPLETE EDITION
-Version 1.0.0
+Version 1.0.1
 
 INCLUDED FEATURES
 - Battery lock screen with five-tap setup gesture and four-digit PIN.
 - 50 built-in performer profile presets plus custom profiles.
-- Profile photo upload, clipboard image paste, and Google Images search.
+- Profile photo upload and clipboard image paste, with compressed images stored in IndexedDB instead of filling localStorage; supports Google Images search.
 - Google Images query: performer name + "xxx portrait"; opens in the current Samsung/Android browser tab.
 - Media Library with IndexedDB video storage, profile assignment, playback speed and fullscreen controls.
 - Games Arcade with Queen's Guess. Add profile photos before starting the guessing game.
-- Single-winner Royal Queen title and winner history; awarding another profile transfers the title.
-- Appearance customization, local settings backup/import, and app update checker.
+- Single-winner Royal Queen title and persistent winner history; awarding another profile transfers the title.
+- Appearance customization saved independently, local settings backup/import, and app update checker.
 - Offline-capable service worker and portrait-oriented PWA manifest.
 
 NOT INCLUDED
