@@ -41,3 +41,10 @@ NEXVAULT 2 audit notes
 
 NEXVAULT v4 — ROYAL AWARDS
 The Royal Queen section now has six independent award categories, each with its own trophy artwork, current winner, profile picker, video/profile-image counts, and winner-change history. Winner selections are stored in the local app data on this device. Profile portraits continue to use IndexedDB image storage. The six trophy PNG assets are bundled in /assets and cached by the service worker.
+
+
+VERSION 6 ADDITION
+- Added a Home-page-only AI Moaning Studio section (not a bottom navigation tab).
+- Includes 10 fictional adult voice profiles and 2 original wordless, computer-synthesized vocal-effect clips per profile (20 WAV files total).
+- Audio files are bundled and cached for offline playback after the first successful load. Sound favourites are stored separately in this browser and do not alter existing profile, award, PIN, media, or settings data.
+- The bundled audio is synthetic vocal-effect audio, not a naturalistic AI voice model, a recording, or a voice clone.
