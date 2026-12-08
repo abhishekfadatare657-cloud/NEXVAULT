@@ -1,5 +1,5 @@
-NEXVAULT — COMPLETE EDITION
-Version 1.0.1
+NEXVAULT — COMPLETE EDITION V9
+Version 9.0.0
 
 INCLUDED FEATURES
 - Battery lock screen with five-tap setup gesture and four-digit PIN.
@@ -48,3 +48,23 @@ VERSION 6 ADDITION
 - Includes 10 fictional adult voice profiles and 2 original wordless, computer-synthesized vocal-effect clips per profile (20 WAV files total).
 - Audio files are bundled and cached for offline playback after the first successful load. Sound favourites are stored separately in this browser and do not alter existing profile, award, PIN, media, or settings data.
 - The bundled audio is synthetic vocal-effect audio, not a naturalistic AI voice model, a recording, or a voice clone.
+
+
+NEXVAULT V9 — ROYAL RANKING + ONLINE VIDEO LINKS
+
+ADDITIONS
+- Royal Ranking: all-time, monthly and weekly points views; top-three podium; ranking movement indicators; points chart; career-best totals and achievement chips.
+- Point controls: add or deduct points for a profile. Activity journal entries can be edited or deleted; the latest actions can be undone. Protected two-step reset and CSV export are included.
+- Video Search: five independent HTTPS website shortcut fields. Each shortcut can be saved and opened; saved URLs persist in the app data. Android will use the available browser handoff, with Samsung Internet targeted when installed.
+- Online Video Library: save HTTPS video/source URLs, rename, search, delete, and assign or move each link between profiles. Assigned links are also shown on the corresponding profile detail.
+- Online playback: supported direct MP4/WebM/OGV URLs use the in-app video element with playback speed, seek controls, double-click ±10-second seeking, fullscreen and best-effort landscape orientation. YouTube and Vimeo URLs are converted to their official embed players where possible.
+- Resume: direct-stream playback position is saved locally and restored when supported. Provider iframe playback controls and resume behavior depend on the provider.
+- Privacy: only the URL, display name, profile assignment, date and supported playback position are saved for online items. The online library does not fetch, download, or upload video files.
+- The existing V8 Media Library for local files is retained unchanged for backward compatibility; it is separate from the new Online Video Library.
+- New ranking records, shortcut URLs and online video metadata are included in the existing Settings Backup JSON because they are part of the app data object.
+
+IMPORTANT SOURCE LIMITATIONS
+- A website must allow embedding or direct streaming for in-app playback. Some sites block embedding, require login, use DRM, or prohibit external playback. NEXVAULT does not bypass those restrictions; use the source website in the browser when in-app playback is unavailable.
+- Quality selection is available only if the source/provider exposes quality variants and its own player controls.
+- The app uses browser localStorage for these small metadata records. Browser data clearing or changing browser/origin can remove or isolate them. Export Settings Backup before moving the app to another browser/origin.
+- Static validation was performed on JavaScript syntax, JSON metadata, required HTML IDs, cache references, and ZIP integrity. Automated interactive browser testing was blocked by the execution environment; verify the published site on the target Android browser before relying on it.
