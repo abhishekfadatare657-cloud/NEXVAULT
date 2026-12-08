@@ -1,5 +1,5 @@
-NEXVAULT — COMPLETE EDITION V9
-Version 9.0.0
+NEXVAULT — COMPLETE EDITION V10
+Version 10.0.0
 
 INCLUDED FEATURES
 - Battery lock screen with five-tap setup gesture and four-digit PIN.
@@ -50,7 +50,7 @@ VERSION 6 ADDITION
 - The bundled audio is synthetic vocal-effect audio, not a naturalistic AI voice model, a recording, or a voice clone.
 
 
-NEXVAULT V9 — ROYAL RANKING + ONLINE VIDEO LINKS
+NEXVAULT V9 — ROYAL RANKING + ONLINE VIDEO LINKS (retained)
 
 ADDITIONS
 - Royal Ranking: all-time, monthly and weekly points views; top-three podium; ranking movement indicators; points chart; career-best totals and achievement chips.
@@ -68,3 +68,12 @@ IMPORTANT SOURCE LIMITATIONS
 - Quality selection is available only if the source/provider exposes quality variants and its own player controls.
 - The app uses browser localStorage for these small metadata records. Browser data clearing or changing browser/origin can remove or isolate them. Export Settings Backup before moving the app to another browser/origin.
 - Static validation was performed on JavaScript syntax, JSON metadata, required HTML IDs, cache references, and ZIP integrity. Automated interactive browser testing was blocked by the execution environment; verify the published site on the target Android browser before relying on it.
+
+
+NEXVAULT V10 UPDATE
+- Online video playback no longer falls back to opening a website in an external browser.
+- Direct MP4/M4V/WebM/OGV streams play in the built-in player; HLS plays only where the browser natively supports it.
+- YouTube and Vimeo use their official embedded players inside the app when permitted by the provider.
+- Ordinary webpage URLs and unsupported/blocked streams remain saved but show an in-app unsupported message.
+- The iframe is sandboxed to prevent top-level navigation/popups.
+- Video URL, profile assignment and playback position remain metadata only; video files are not downloaded or uploaded by the Online Video Library.
