@@ -1,5 +1,5 @@
-NEXVAULT — COMPLETE EDITION V10
-Version 10.0.0
+NEXVAULT — COMPLETE EDITION V11
+Version 11.0.0
 
 INCLUDED FEATURES
 - Battery lock screen with five-tap setup gesture and four-digit PIN.
@@ -77,3 +77,12 @@ NEXVAULT V10 UPDATE
 - Ordinary webpage URLs and unsupported/blocked streams remain saved but show an in-app unsupported message.
 - The iframe is sandboxed to prevent top-level navigation/popups.
 - Video URL, profile assignment and playback position remain metadata only; video files are not downloaded or uploaded by the Online Video Library.
+
+
+NEXVAULT V11 UPDATE
+- Website-page URLs now attempt to load the original HTTPS page inside the NEXVAULT online player using a sandboxed in-app iframe. The website remains the host; NEXVAULT stores only link metadata and playback position where available. No video files are downloaded or uploaded.
+- The in-app page view does not automatically open an external browser. Sites that block framing, require unsupported authentication, or use DRM may still refuse playback; NEXVAULT does not bypass those restrictions.
+- Fixed startup PIN reveal: the PIN panel remains hidden until the battery ring is tapped five times, whether a PIN already exists or not.
+- Battery percentage continues to update from the browser Battery Status API where the browser/device exposes it. Some Android browsers do not expose this API and will show --%.
+- Updated the interface default font to Inter (with system fallback); existing system-font preference is migrated to Inter.
+- Existing V10 features and local data schema are retained.
