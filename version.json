@@ -1,1 +1,4 @@
-{"version":"13.1.0","edition":"local-only","build":"visual-customization-studio"}
+{
+  "version": 10,
+  "name": "NEXVAULT"
+}
