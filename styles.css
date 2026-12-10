@@ -173,3 +173,25 @@ body{font-family:var(--custom-font);background-color:var(--bg);color:var(--white
 @media(max-width:700px){.v9-search-grid{grid-template-columns:1fr}.v9-online-card{align-items:stretch;flex-direction:column}.v9-card-actions{justify-content:flex-start}.ranking-podium{gap:7px}.podium-card{padding:10px 5px;min-height:110px}.podium-card b{font-size:12px}.ranking-row{grid-template-columns:38px 1fr auto;padding:11px}.ranking-journal-row{flex-wrap:wrap}.ranking-journal-row span{flex-basis:100%}.v9-form-row .btn{flex:1}}
 .ranking-insights{margin-top:16px}.ranking-chart{display:grid;gap:9px}.ranking-bar{display:grid;grid-template-columns:minmax(90px,150px) 1fr auto;align-items:center;gap:10px;font-size:12px}.ranking-track{height:10px;background:#29242a;border-radius:20px;overflow:hidden}.ranking-track i{display:block;height:100%;border-radius:20px;background:linear-gradient(90deg,#8d6a2c,#f2d58d)}.ranking-achievements{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.achievement-chip{border:1px solid var(--line,#55452c);border-radius:20px;padding:7px 10px;color:var(--gold,#d8b66b);font-size:11px}.online-player-controls{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:10px}.online-player-controls label{display:flex;align-items:center;gap:6px;font-size:12px}.online-player-controls select{width:auto;min-width:85px}
 .ranking-avatar{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;overflow:hidden;border:1px solid var(--gold,#d8b66b);border-radius:50%;background:radial-gradient(circle,#48351a,#171217);color:var(--gold,#d8b66b);font-size:13px;font-weight:800}.ranking-avatar img{width:100%;height:100%;object-fit:cover}.ranking-avatar.small-avatar{width:34px;height:34px;flex-basis:34px;font-size:11px}.ranking-identity{display:flex;align-items:center;gap:10px;min-width:0}.ranking-identity>span:last-child{overflow-wrap:anywhere}.podium-card .ranking-avatar{margin:0 auto}
+
+
+/* NEXVAULT Royal Purple & Gold redesign layer — additive visual theme */
+:root{--bg:#07040d;--panel:#120b1d;--panel2:#1b1029;--line:#5a287d;--red:#3b0875;--red2:#a51cff;--gold:#f2bd4b;--gold2:#ffe2a0;--white:#fbf7ff;--muted:#b9a9c8}
+body{background:radial-gradient(ellipse at 8% 0%,#40106b55 0,transparent 38%),radial-gradient(ellipse at 92% 8%,#9d19e733 0,transparent 34%),radial-gradient(ellipse at 50% 100%,#32104c44 0,transparent 46%),var(--bg)}
+.topbar{background:#090510eF;border-bottom-color:#a51cff55;box-shadow:0 8px 30px #0008}
+.brand-mark,.brand b,.brand small{color:var(--gold2);text-shadow:0 0 14px #f2bd4b55}
+.nav-item.active,.nav-item:hover{background:linear-gradient(100deg,#8b16df44,#32104b22);border-color:#c34aff88;color:#ffe2a0;box-shadow:inset 0 0 18px #a51cff18,0 0 16px #a51cff18}
+.hero{border-color:#a51cff99;background:linear-gradient(115deg,#170b27 0,#13091f 48%,#32104b 100%);box-shadow:inset 0 0 45px #a51cff18,0 14px 38px #0008}
+.hero:after{border-color:#f2bd4b44;box-shadow:0 0 0 30px #a51cff0b,0 0 0 65px #f2bd4b08}
+.emblem-ring,.battery-ring{border-color:#f2bd4b99;box-shadow:0 0 0 8px #a51cff12,0 0 42px #a51cff3b,inset 0 0 32px #f2bd4b18}
+.panel,.stat-card,.feature-card,.game-card,.profile-card{background:linear-gradient(145deg,#1a1027dd,#0e0917ee);border-color:#7434a0aa;box-shadow:inset 0 1px #ffffff0b,0 10px 28px #0005;backdrop-filter:blur(12px)}
+.feature-card:hover,.profile-card:hover{border-color:#e4a8ff;box-shadow:0 0 0 1px #a51cff55,0 0 24px #a51cff2c,0 12px 28px #0008}
+.btn-gold{background:linear-gradient(120deg,#ffe7a8,#f2bd4b 48%,#b87920);border-color:#fff0c2;box-shadow:0 0 18px #f2bd4b30}
+.btn-outline,.tiny-btn,.field{border-color:#6c348c;background:#170d24;color:var(--white)}
+.profile-image{background:radial-gradient(circle at 50% 28%,#7c24a5,#26103e 68%,#100819)}
+.status-chip{border-color:#75449a;color:#e5c2ff}
+.cloud-sync-panel{margin:0 0 18px;border:1px solid #a51cff99;background:linear-gradient(125deg,#1a0c2b,#10091a 62%,#2c1041);box-shadow:0 0 28px #a51cff20,inset 0 0 28px #f2bd4b08}
+.cloud-sync-head{display:flex;align-items:center;justify-content:space-between;gap:14px}.cloud-sync-head h2{font:26px Georgia,serif;margin:5px 0;color:var(--gold2)}.cloud-sync-head p{font-size:12px;margin:5px 0}.cloud-icon{font-size:44px;color:#e7b8ff;text-shadow:0 0 22px #a51cff99}.cloud-sync-toggle{margin-top:15px}.cloud-sync-toggle input{accent-color:#b42cff;width:20px;height:20px}.cloud-sync-status{margin-top:12px;padding:10px 12px;border-radius:10px;border:1px solid #4b9b6a;background:#12331f66;color:#b9f4cb;font-size:12px}.cloud-sync-status.is-pending{border-color:#b47a2a;background:#38250b88;color:#ffe2a0}.cloud-sync-note{line-height:1.55;margin:12px 0 0}.cloud-sync-note b{color:var(--gold2)}
+@keyframes royalAmbient{0%,100%{background-position:0% 0%,100% 0%,50% 100%}50%{background-position:8% 4%,92% 8%,48% 94%}}
+body:not(.no-custom-gradient){background-size:150% 150%;animation:royalAmbient 24s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){body:not(.no-custom-gradient){animation:none}.page{animation:none}}

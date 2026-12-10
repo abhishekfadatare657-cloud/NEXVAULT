@@ -1,0 +1,21 @@
+NEXVAULT V12 — ROYAL PURPLE & GOLD / CLOUD SYNC PREFERENCE
+
+Included:
+- Additive Royal Purple & Gold visual theme layer.
+- Settings > Cloud Sync preference toggle.
+- Sync preference is stored with the existing app data record.
+- Turning the toggle OFF keeps the app in the existing local-only storage mode.
+- Existing local storage key, customization storage key, profile image handling, and existing feature code are retained.
+- Service worker/static asset cache version bumped to V12.
+
+IMPORTANT CLOUD SYNC STATUS:
+Cross-device cloud synchronization is NOT connected in this build. The toggle records the user's preference and displays a clear setup-required status. It does not upload data or pretend that devices are synchronized. A real cloud backend, authentication configuration, and secure storage rules must be configured before ON can synchronize data between phones.
+
+DATA SAFETY:
+This ZIP does not clear or migrate browser storage. Existing local data remains in the browser where it was saved. The original V11 ZIP is not modified. For safety, export a backup from Settings before installing an update.
+
+VALIDATION:
+- app.js passed Node syntax check.
+- manifest.json and version.json parsed as valid JSON.
+- ZIP CRC integrity test passed.
+- This is static/source validation; no live-device functional test has been performed.
