@@ -189,15 +189,4 @@ body{background:radial-gradient(ellipse at 50% -20%,#32175b 0,transparent 52%),r
 .field{background:#171126;border-color:#554074}
 .battery-ring{border-color:#b68b48;background:radial-gradient(circle,#2a1742 0,#0c0915 68%);box-shadow:0 0 0 10px #c9a44f0b,0 0 50px #6c35a855,inset 0 0 35px #c9a44f15}
 .emblem-ring{border-color:#d1ac62;text-shadow:0 0 28px #c9a44f77}
-.cloud-sync-panel{margin:18px 0;padding:clamp(16px,3vw,26px);border-color:#8b6ab8;background:linear-gradient(145deg,#1c1230,#100b1b)}
-.cloud-sync-panel textarea{width:100%;resize:vertical;font:12px/1.5 ui-monospace,monospace}
-.cloud-auth-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
-.cloud-auth-grid .control-label{display:grid;gap:6px;font-size:12px;color:var(--gold2)}
-.cloud-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:12px 0}
-.cloud-toggle{margin:14px 0;border-color:#8262a9;background:#ffffff08}
-.cloud-status{padding:10px 12px;border:1px solid #594477;border-radius:8px;background:#080611;color:#e7d8ff;font-size:12px;overflow-wrap:anywhere}
-.cloud-help{margin-top:12px;padding:12px;border:1px solid #49366d;border-radius:8px;background:#ffffff04;font-size:12px}
-.cloud-help summary{cursor:pointer;color:var(--gold2);font-weight:700}
-.cloud-help li{margin:5px 0}
-.media-item .tiny-btn{white-space:nowrap}
-@media(max-width:700px){.cloud-auth-grid{grid-template-columns:1fr}.cloud-actions .btn{flex:1}.media-item{grid-template-columns:70px minmax(0,1fr);}.media-item select,.media-item>div:last-child{grid-column:1/-1}.media-item>div:last-child{justify-content:flex-start!important;flex-wrap:wrap}}
+
