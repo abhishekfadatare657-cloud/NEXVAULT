@@ -5,7 +5,7 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#080611",
-  "theme_color": "#170d2a",
+  "background_color": "#10091e",
+  "theme_color": "#4b1c78",
   "description": "A private, local-first profile and media vault with games and personalization."
 }
