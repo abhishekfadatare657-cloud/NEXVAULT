@@ -1,5 +1,6 @@
-NEXVAULT — COMPLETE EDITION V11
-Version 11.0.0
+NEXVAULT — COMPLETE EDITION V13 ROYAL CLOUD VAULT
+Version 13.0.0
+Built from the supplied V11 source with additive cloud-sync and visual updates. See the V13 section at the end for Firebase setup.
 
 INCLUDED FEATURES
 - Battery lock screen with five-tap setup gesture and four-digit PIN.
@@ -86,3 +87,67 @@ NEXVAULT V11 UPDATE
 - Battery percentage continues to update from the browser Battery Status API where the browser/device exposes it. Some Android browsers do not expose this API and will show --%.
 - Updated the interface default font to Inter (with system fallback); existing system-font preference is migrated to Inter.
 - Existing V10 features and local data schema are retained.
+
+NEXVAULT V13 — ROYAL PURPLE & GOLD + OPTIONAL FIREBASE CLOUD SYNC
+Version 13.0.0
+
+PRESERVATION
+- V13 is built from the supplied NEXVAULT 11 ZIP. The original V11 archive is not modified.
+- The existing localStorage keys and IndexedDB database names are retained. V13 does not clear, rename, or reset existing app storage during upgrade.
+- The app PIN remains device-local and is intentionally not uploaded to Firebase.
+- Cloud Sync defaults to OFF. When OFF, NEXVAULT continues using local storage only.
+- Turning Sync OFF does not delete cloud files, cloud records, or local files.
+
+CLOUD SYNC SETUP (REQUIRED BEFORE IT CAN CONNECT)
+1. Create a Firebase project at https://console.firebase.google.com/.
+2. In Project settings, add a Web App and copy its Firebase config object. Paste the JSON object into Settings > Cloud Sync > Firebase Web App Configuration. Do not paste a private service-account key.
+3. In Firebase Authentication > Sign-in method, enable Email/Password.
+4. Create a Cloud Firestore database.
+5. Enable Firebase Storage.
+6. Publish these Firestore rules:
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
+
+7. Publish these Firebase Storage rules:
+
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /users/{userId}/{allPaths=**} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}
+
+8. On each phone, open the same deployed NEXVAULT website, paste the same Firebase Web App config, and sign in with the same account. On the first phone, enable Sync. Existing local records are merged into the cloud; they are not intentionally replaced by an empty cloud state.
+
+WHAT SYNC INCLUDES
+- Profile records, custom profiles, award winners/history, ranking records, online video links, app preferences/customization, sound favourites, profile photos and custom award trophy images.
+- Local video files selected with Add Video can be uploaded to the signed-in user's Firebase Storage when Sync is ON. Their metadata and profile assignment are stored in Firestore.
+- A video uploaded from Phone 2 appears in the Media Library on Phone 1 as a cloud video. It can be played from its cloud URL and has a “Save to this device” action that stores a local copy in that phone's IndexedDB.
+- Online video links remain URL/metadata only; the original online video file is not downloaded or uploaded by NEXVAULT.
+- Video files created with “Link from storage” are device-local file handles and are not uploaded.
+
+COST / PRIVACY
+- Firebase Storage and Firestore have usage quotas and may incur charges depending on project plan and use. Large video uploads consume Storage quota and bandwidth. Review Firebase billing and usage before syncing large files.
+- Use only files you have the right to store. Do not put service-account credentials in the app. Firebase web config is public client configuration; security is enforced by Authentication and the rules above.
+- PINs are not cloud-synced. Users must set/unlock the PIN separately on each device.
+
+IMPORTANT LIMITATIONS
+- Cloud Sync is an integration that requires the user's own Firebase project/configuration and published security rules. It is not active until those steps are completed.
+- This source-only validation cannot verify a real Firebase account, Storage billing, Android browser permissions, multi-device network behaviour, or actual playback on physical phones. Test with small non-sensitive files first.
+- Sync uses per-device snapshots and per-record timestamps for merging. It is not a transactional collaborative editor; avoid editing the same record simultaneously on both phones.
+
+FIREBASE STORAGE CORS (FOR BROWSER DOWNLOADS)
+Some Firebase Storage buckets require a CORS policy for browser-based video/image downloads. If media download or “Save to this device” reports a CORS error, install Google Cloud CLI, then run:
+
+  gcloud storage buckets update gs://YOUR_STORAGE_BUCKET --cors-file=storage-cors.json
+
+Replace YOUR_STORAGE_BUCKET with the storageBucket value from your Firebase Web App config. The supplied storage-cors.json allows the current GitHub Pages origin and localhost test origin. If your deployed domain changes, update the origin list and apply the policy again.

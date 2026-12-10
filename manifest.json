@@ -1,11 +1,11 @@
 {
-  "name": "NEXVAULT — Your Private Media Vault",
+  "name": "NEXVAULT \u2014 Royal Cloud Vault",
   "short_name": "NEXVAULT",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
-  "background_color": "#07040d",
-  "theme_color": "#07040d",
+  "background_color": "#080611",
+  "theme_color": "#170d2a",
   "description": "A private, local-first profile and media vault with games and personalization."
 }
