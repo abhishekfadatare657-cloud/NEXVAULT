@@ -1,0 +1,12 @@
+NEXVAULT 13.1.0 — Change Summary
+
+1. Replaced the crowded navigation with Home, Profiles, Library, Ranking and More.
+2. More menu retains access to Royal Queen, Online Video Library, Video Search, Games Arcade and Settings.
+3. Added matching five-item mobile bottom navigation.
+4. Applied royal purple glassmorphism styling across the app: translucent frosted panels, purple/lavender glow, rounded cards and readable high-contrast text.
+5. Added Settings > Visual Customization Studio.
+6. Studio provides section/subsection targeting, 10 initial image bars per selected target, unlimited Add Bar, image upload/replace, opacity, size, placement, drag-and-drop, center/background behavior, reset, undo/redo and local persistence through IndexedDB.
+7. Bundled Lady 02 and applied it as Profiles background at 60% opacity.
+8. Bundled Lady 03 and applied it to Games Arcade and Queen's Guess background at 25% opacity.
+9. The exact approved Lady 01 asset was unavailable and is intentionally not substituted. It must be re-uploaded for a complete three-image package.
+10. Existing local-only architecture and existing app data structures were retained. No cloud sync was added.

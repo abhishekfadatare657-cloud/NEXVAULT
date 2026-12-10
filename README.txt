@@ -107,3 +107,30 @@ Version 13.0.2 fixes:
 - Fixed profile image persistence: saving a Blob URL no longer strips the live image reference from in-memory profile data.
 - Improved Android clipboard image handling, verified pasted image URLs before saving, and added an image-decoding fallback for browsers without createImageBitmap.
 - Profile images continue to be stored in the existing IndexedDB image store; app data keys and existing records are preserved.
+
+NEXVAULT 13.1.0 — PURPLE GLASSMORPHISM + VISUAL CUSTOMIZATION STUDIO
+
+This build adds:
+- Unified royal-purple glassmorphism styling with frosted panels, bright lavender/purple glow, rounded glass cards and high-contrast labels.
+- Five primary navigation destinations: Home, Profiles, Library, Ranking and More. More contains Royal Queen, Online Video Library, Video Search, Games Arcade and Settings.
+- Mobile bottom navigation using the same five destinations.
+- Settings > Visual Customization Studio with section and subsection targets, ten starting image bars per selected target, Add Bar for additional slots, image upload/replace, opacity, image size, layer placement, direct touch/mouse drag positioning, center-to-background placement, reset, undo/redo and local saving.
+- Image layers and their settings are stored in a separate local IndexedDB database; no cloud sync is used.
+- Lady 02 is bundled as assets/lady-02.webp and applied to the Profiles screen background at 60% opacity.
+- Lady 03 is bundled as assets/lady-03.png and applied to Games Arcade and Queen's Guess game backgrounds at 25% opacity. The same editor can customize all other sections and subsections.
+
+IMPORTANT ASSET NOTE:
+The exact approved Lady 01 generated image was not available among the supplied files at build time. It has not been replaced with a different image. Re-upload the exact approved Lady 01 asset to add it to a later ZIP.
+
+Preservation notes:
+- Existing local app data keys and existing profile/media data logic remain unchanged.
+- Existing sections and game logic are retained; navigation is reorganized only.
+- Existing local-only behaviour is retained. There is no Firebase SDK or cloud synchronization.
+- The Online Video Library continues to save links/metadata locally and does not download or upload external video files.
+
+Testing performed:
+- JavaScript syntax check (Node.js): passed.
+- HTML parsing: passed.
+- manifest.json and version.json JSON parsing: passed.
+- ZIP integrity check: performed after packaging.
+- Full interactive Android/device testing was not possible in this environment; test drag placement and image persistence in the target Android browser after installing.
